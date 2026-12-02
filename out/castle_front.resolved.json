@@ -1,0 +1,1531 @@
+{
+	"bounds": {
+		"ceiling": 260,
+		"floor": -90,
+		"margin": 30,
+		"maxX": 380,
+		"maxZ": 350,
+		"minX": -380,
+		"minZ": -350
+	},
+	"edges": [
+		{
+			"from": "spawn_hall",
+			"fromPort": "s1",
+			"kind": "mate",
+			"since": "0002_spawn_and_undercroft",
+			"to": "hall_revive",
+			"toPort": "entry",
+			"traverse": {
+				"clearance": 10,
+				"length": 48.561,
+				"maxSlope": 12.8043,
+				"minWidth": 10
+			},
+			"twoWay": true
+		},
+		{
+			"from": "hall_revive",
+			"fromPort": "exit",
+			"kind": "mate",
+			"since": "0002_spawn_and_undercroft",
+			"to": "gallery",
+			"toPort": "s7",
+			"traverse": {
+				"clearance": 22,
+				"length": 0,
+				"maxSlope": 0,
+				"minWidth": "Infinity"
+			},
+			"twoWay": true
+		},
+		{
+			"from": "gallery",
+			"fromPort": "s5",
+			"kind": "mate",
+			"since": "0002_spawn_and_undercroft",
+			"to": "undercroft_stair",
+			"toPort": "top",
+			"traverse": {
+				"clearance": 9,
+				"length": 35.3836,
+				"maxSlope": 0,
+				"minWidth": 9,
+				"stepped": true
+			},
+			"twoWay": true
+		},
+		{
+			"from": "undercroft_stair",
+			"fromPort": "bottom",
+			"kind": "mate",
+			"since": "0002_spawn_and_undercroft",
+			"to": "undercroft",
+			"toPort": "s1",
+			"traverse": {
+				"clearance": 15,
+				"length": 0,
+				"maxSlope": 0,
+				"minWidth": "Infinity"
+			},
+			"twoWay": true
+		},
+		{
+			"from": "gallery",
+			"fromPort": "s2",
+			"gate": "dragon_1",
+			"kind": "mate",
+			"since": "0003_dragon_gate_and_seams",
+			"to": "rocket_stair",
+			"toPort": "bottom",
+			"traverse": {
+				"clearance": 9,
+				"length": 31.6228,
+				"maxSlope": 0,
+				"minWidth": 8,
+				"stepped": true
+			},
+			"twoWay": true
+		},
+		{
+			"from": "rocket_stair",
+			"fromPort": "top",
+			"kind": "mate",
+			"since": "0003_dragon_gate_and_seams",
+			"to": "rocket_pad",
+			"toPort": "in",
+			"traverse": {
+				"clearance": 26,
+				"length": 0,
+				"maxSlope": 0,
+				"minWidth": "Infinity"
+			},
+			"twoWay": true
+		},
+		{
+			"from": "gallery",
+			"fromPort": "s1",
+			"kind": "mate",
+			"since": "0003_dragon_gate_and_seams",
+			"to": "hall_east",
+			"toPort": "entry",
+			"traverse": {
+				"clearance": 10,
+				"length": 144.6172,
+				"maxSlope": 3.8141,
+				"minWidth": 10
+			},
+			"twoWay": true
+		},
+		{
+			"from": "hall_east",
+			"fromPort": "exit",
+			"gap": {
+				"closed": true,
+				"facing": 0,
+				"rise": 0,
+				"span": 0
+			},
+			"kind": "close",
+			"since": "0003_dragon_gate_and_seams",
+			"to": "spawn_hall",
+			"toPort": "s2",
+			"traverse": {
+				"clearance": 20,
+				"length": 0,
+				"maxSlope": 0,
+				"minWidth": "Infinity"
+			},
+			"twoWay": true
+		}
+	],
+	"features": [
+		{
+			"half": "castle",
+			"height": 6,
+			"id": "dragon_1_mouth",
+			"kind": "dragon_mouth",
+			"needs": [],
+			"node": "gallery",
+			"offset": 0,
+			"pos": {
+				"x": 0,
+				"y": 11,
+				"z": -107.4985
+			},
+			"since": "0003_dragon_gate_and_seams",
+			"wall": "n",
+			"yaw": 180
+		},
+		{
+			"half": "castle",
+			"height": 0,
+			"id": "bow_pedestal",
+			"kind": "bow_pedestal",
+			"needs": [
+				"dragon_1"
+			],
+			"node": "gallery",
+			"offset": 0,
+			"pos": {
+				"x": 0,
+				"y": 5,
+				"z": -86.2492
+			},
+			"since": "0003_dragon_gate_and_seams",
+			"yaw": 0
+		},
+		{
+			"half": "castle",
+			"height": 3,
+			"id": "perk_revive",
+			"kind": "perk",
+			"needs": [],
+			"node": "spawn_hall",
+			"offset": -9,
+			"pos": {
+				"x": 23,
+				"y": 3,
+				"z": -9
+			},
+			"since": "0003_dragon_gate_and_seams",
+			"wall": "e",
+			"yaw": 90
+		},
+		{
+			"half": "castle",
+			"height": 4,
+			"id": "wallbuy_smg",
+			"kind": "wallbuy",
+			"needs": [],
+			"node": "spawn_hall",
+			"offset": 7,
+			"pos": {
+				"x": -23,
+				"y": 4,
+				"z": -7
+			},
+			"since": "0003_dragon_gate_and_seams",
+			"wall": "w",
+			"yaw": 270
+		}
+	],
+	"frame": {
+		"anchor": "spawn_hall",
+		"axes": {
+			"forward": "-Z",
+			"right": "+X",
+			"up": "+Y"
+		},
+		"bearing": "0 = forward, + = clockwise from above",
+		"units": "studs"
+	},
+	"gates": [
+		{
+			"at": "gallery",
+			"id": "dragon_1",
+			"kind": "dragon",
+			"label": "the gallery dragon",
+			"needs": [],
+			"needsNodes": [],
+			"since": "0003_dragon_gate_and_seams"
+		}
+	],
+	"map": "castle_front",
+	"progression": {
+		"gateTier": {
+			"dragon_1": 2
+		},
+		"rounds": 3,
+		"tier": {
+			"gallery": 1,
+			"hall_east": 1,
+			"hall_revive": 1,
+			"rocket_pad": 2,
+			"rocket_stair": 2,
+			"spawn_hall": 0,
+			"undercroft": 1,
+			"undercroft_stair": 1
+		}
+	},
+	"seams": [
+		{
+			"address": "undercroft.s",
+			"half": "castle",
+			"height": 9,
+			"id": "breach_undercroft_s",
+			"node": "undercroft",
+			"note": "collapsed wall section onto the dig floor, the lower of the two breaches",
+			"port": "s3",
+			"pos": {
+				"x": -33.2492,
+				"y": -21,
+				"z": -44.2492
+			},
+			"since": "0003_dragon_gate_and_seams",
+			"to": "trenches",
+			"width": 9,
+			"yaw": 180
+		},
+		{
+			"address": "undercroft.w",
+			"half": "castle",
+			"height": 9,
+			"id": "breach_undercroft_w",
+			"node": "undercroft",
+			"note": "where the excavation broke into the foundations; the flooded tunnel comes in here",
+			"port": "s4",
+			"pos": {
+				"x": -54.2492,
+				"y": -21,
+				"z": -59.2492
+			},
+			"since": "0003_dragon_gate_and_seams",
+			"to": "trenches",
+			"width": 9,
+			"yaw": 90
+		}
+	],
+	"sequence": [
+		{
+			"file": "0001_envelope",
+			"index": 1,
+			"sha256": "2ad2ee7e96b17a13ed795bed48004de8c749644b094d26d7b9245cc03d7903ed",
+			"spacesAdded": 0
+		},
+		{
+			"file": "0002_spawn_and_undercroft",
+			"index": 2,
+			"sha256": "9b9aa000ef66580e680e8cfbe39decbea7111937df17535d192e72d5a855051c",
+			"spacesAdded": 5
+		},
+		{
+			"file": "0003_dragon_gate_and_seams",
+			"index": 3,
+			"sha256": "5c7becc6c60a2c003eb026adab89ade7a4361c6a7c27dd47d6cf3747be036e4b",
+			"spacesAdded": 3
+		}
+	],
+	"spaces": [
+		{
+			"bounds": {
+				"maxX": 23,
+				"maxY": 20,
+				"maxZ": 17,
+				"minX": -23,
+				"minY": 0,
+				"minZ": -17
+			},
+			"frame": {
+				"pos": {
+					"x": 0,
+					"y": 0,
+					"z": 0
+				},
+				"yaw": 0
+			},
+			"half": "castle",
+			"id": "spawn_hall",
+			"kind": "room",
+			"params": {
+				"centroid": {
+					"x": 0,
+					"z": 0
+				},
+				"doorHeight": 11,
+				"footprint": "rect",
+				"height": 20,
+				"poly": [
+					{
+						"x": -23,
+						"z": -17
+					},
+					{
+						"x": 23,
+						"z": -17
+					},
+					{
+						"x": 23,
+						"z": 17
+					},
+					{
+						"x": -23,
+						"z": 17
+					}
+				],
+				"sides": 4
+			},
+			"placedBy": "anchor",
+			"portAlias": {
+				"e": "s2",
+				"n": "s1",
+				"s": "s3",
+				"w": "s4"
+			},
+			"ports": {
+				"s1": {
+					"height": 11,
+					"pos": {
+						"x": 0,
+						"y": 0,
+						"z": -17
+					},
+					"width": 10,
+					"yaw": 0
+				},
+				"s2": {
+					"height": 11,
+					"pos": {
+						"x": 23,
+						"y": 0,
+						"z": 0
+					},
+					"width": 10,
+					"yaw": 270
+				},
+				"s3": {
+					"height": 11,
+					"pos": {
+						"x": 0,
+						"y": 0,
+						"z": 17
+					},
+					"width": 10,
+					"yaw": 180
+				},
+				"s4": {
+					"height": 11,
+					"pos": {
+						"x": -23,
+						"y": 0,
+						"z": 0
+					},
+					"width": 10,
+					"yaw": 90
+				}
+			},
+			"role": "spawn",
+			"shell": 2.5,
+			"since": "0002_spawn_and_undercroft",
+			"solids": [
+				{
+					"poly": [
+						{
+							"x": -23,
+							"z": -17
+						},
+						{
+							"x": 23,
+							"z": -17
+						},
+						{
+							"x": 23,
+							"z": 17
+						},
+						{
+							"x": -23,
+							"z": 17
+						}
+					],
+					"y0": 0,
+					"y1": 20
+				}
+			],
+			"surfaces": {
+				"s1": {
+					"centre": {
+						"x": 0,
+						"y": 0,
+						"z": -17
+					},
+					"side": 1,
+					"span": 46,
+					"usableHeight": 17.5,
+					"usableWidth": 41,
+					"yaw": 0
+				},
+				"s2": {
+					"centre": {
+						"x": 23,
+						"y": 0,
+						"z": 0
+					},
+					"side": 2,
+					"span": 34,
+					"usableHeight": 17.5,
+					"usableWidth": 29,
+					"yaw": 270
+				},
+				"s3": {
+					"centre": {
+						"x": 0,
+						"y": 0,
+						"z": 17
+					},
+					"side": 3,
+					"span": 46,
+					"usableHeight": 17.5,
+					"usableWidth": 41,
+					"yaw": 180
+				},
+				"s4": {
+					"centre": {
+						"x": -23,
+						"y": 0,
+						"z": 0
+					},
+					"side": 4,
+					"span": 34,
+					"usableHeight": 17.5,
+					"usableWidth": 29,
+					"yaw": 90
+				}
+			},
+			"traverse": {
+				"clearance": 20,
+				"length": 0,
+				"maxSlope": 0,
+				"minWidth": "Infinity"
+			}
+		},
+		{
+			"bounds": {
+				"maxX": 5,
+				"maxY": 15,
+				"maxZ": -17,
+				"minX": -5,
+				"minY": 0,
+				"minZ": -65
+			},
+			"frame": {
+				"pos": {
+					"x": 0,
+					"y": 0,
+					"z": -17
+				},
+				"yaw": 0
+			},
+			"half": "castle",
+			"id": "hall_revive",
+			"kind": "corridor",
+			"params": {
+				"chamfer": 2,
+				"height": 10,
+				"maxSlope": 12.8043,
+				"runLength": 48.561,
+				"section": "hex",
+				"width": 10
+			},
+			"placedBy": "mate",
+			"ports": {
+				"entry": {
+					"height": 10,
+					"pos": {
+						"x": 0,
+						"y": 0,
+						"z": -17
+					},
+					"width": 10,
+					"yaw": 180
+				},
+				"exit": {
+					"height": 10,
+					"pos": {
+						"x": 0,
+						"y": 5,
+						"z": -65
+					},
+					"width": 10,
+					"yaw": 0
+				}
+			},
+			"shell": 2,
+			"since": "0002_spawn_and_undercroft",
+			"solids": [
+				{
+					"poly": [
+						{
+							"x": -5,
+							"z": -43
+						},
+						{
+							"x": 5,
+							"z": -43
+						},
+						{
+							"x": 5,
+							"z": -17
+						},
+						{
+							"x": -5,
+							"z": -17
+						}
+					],
+					"y0": 0,
+					"y1": 10
+				},
+				{
+					"poly": [
+						{
+							"x": -5,
+							"z": -65
+						},
+						{
+							"x": 5,
+							"z": -65
+						},
+						{
+							"x": 5,
+							"z": -43
+						},
+						{
+							"x": -5,
+							"z": -43
+						}
+					],
+					"y0": 0,
+					"y1": 15
+				}
+			],
+			"traverse": {
+				"clearance": 10,
+				"length": 48.561,
+				"maxSlope": 12.8043,
+				"minWidth": 10
+			}
+		},
+		{
+			"bounds": {
+				"maxX": 21.2492,
+				"maxY": 27,
+				"maxZ": -65,
+				"minX": -21.2492,
+				"minY": 5,
+				"minZ": -107.4985
+			},
+			"frame": {
+				"pos": {
+					"x": 0,
+					"y": 5,
+					"z": -86.2492
+				},
+				"yaw": 0
+			},
+			"half": "castle",
+			"id": "gallery",
+			"kind": "room",
+			"params": {
+				"centroid": {
+					"x": 0,
+					"z": 0
+				},
+				"doorHeight": 10,
+				"footprint": "octagon",
+				"height": 22,
+				"poly": [
+					{
+						"x": 21.2492,
+						"z": 8.8017
+					},
+					{
+						"x": 21.2492,
+						"z": -8.8017
+					},
+					{
+						"x": 8.8017,
+						"z": -21.2492
+					},
+					{
+						"x": -8.8017,
+						"z": -21.2492
+					},
+					{
+						"x": -21.2492,
+						"z": -8.8017
+					},
+					{
+						"x": -21.2492,
+						"z": 8.8017
+					},
+					{
+						"x": -8.8017,
+						"z": 21.2492
+					},
+					{
+						"x": 8.8017,
+						"z": 21.2492
+					}
+				],
+				"radius": 23,
+				"sides": 8
+			},
+			"placedBy": "mate",
+			"portAlias": {
+				"e": "s1",
+				"n": "s3",
+				"ne": "s2",
+				"nw": "s4",
+				"s": "s7",
+				"se": "s8",
+				"sw": "s6",
+				"w": "s5"
+			},
+			"ports": {
+				"s1": {
+					"height": 10,
+					"pos": {
+						"x": 21.2492,
+						"y": 5,
+						"z": -86.2492
+					},
+					"width": 10,
+					"yaw": 270
+				},
+				"s2": {
+					"height": 10,
+					"pos": {
+						"x": 15.0255,
+						"y": 5,
+						"z": -101.2747
+					},
+					"width": 10,
+					"yaw": 315
+				},
+				"s3": {
+					"height": 10,
+					"pos": {
+						"x": 0,
+						"y": 5,
+						"z": -107.4985
+					},
+					"width": 10,
+					"yaw": 0
+				},
+				"s4": {
+					"height": 10,
+					"pos": {
+						"x": -15.0255,
+						"y": 5,
+						"z": -101.2747
+					},
+					"width": 10,
+					"yaw": 45
+				},
+				"s5": {
+					"height": 10,
+					"pos": {
+						"x": -21.2492,
+						"y": 5,
+						"z": -86.2492
+					},
+					"width": 10,
+					"yaw": 90
+				},
+				"s6": {
+					"height": 10,
+					"pos": {
+						"x": -15.0255,
+						"y": 5,
+						"z": -71.2238
+					},
+					"width": 10,
+					"yaw": 135
+				},
+				"s7": {
+					"height": 10,
+					"pos": {
+						"x": 0,
+						"y": 5,
+						"z": -65
+					},
+					"width": 10,
+					"yaw": 180
+				},
+				"s8": {
+					"height": 10,
+					"pos": {
+						"x": 15.0255,
+						"y": 5,
+						"z": -71.2238
+					},
+					"width": 10,
+					"yaw": 225
+				}
+			},
+			"role": "hub",
+			"shell": 2,
+			"since": "0002_spawn_and_undercroft",
+			"solids": [
+				{
+					"poly": [
+						{
+							"x": 21.2492,
+							"z": -77.4475
+						},
+						{
+							"x": 21.2492,
+							"z": -95.0509
+						},
+						{
+							"x": 8.8017,
+							"z": -107.4985
+						},
+						{
+							"x": -8.8017,
+							"z": -107.4985
+						},
+						{
+							"x": -21.2492,
+							"z": -95.0509
+						},
+						{
+							"x": -21.2492,
+							"z": -77.4475
+						},
+						{
+							"x": -8.8017,
+							"z": -65
+						},
+						{
+							"x": 8.8017,
+							"z": -65
+						}
+					],
+					"y0": 5,
+					"y1": 27
+				}
+			],
+			"surfaces": {
+				"s1": {
+					"centre": {
+						"x": 21.2492,
+						"y": 5,
+						"z": -86.2492
+					},
+					"side": 1,
+					"span": 17.6034,
+					"usableHeight": 20,
+					"usableWidth": 13.6034,
+					"yaw": 270
+				},
+				"s2": {
+					"centre": {
+						"x": 15.0255,
+						"y": 5,
+						"z": -101.2747
+					},
+					"side": 2,
+					"span": 17.6034,
+					"usableHeight": 20,
+					"usableWidth": 13.6034,
+					"yaw": 315
+				},
+				"s3": {
+					"centre": {
+						"x": 0,
+						"y": 5,
+						"z": -107.4985
+					},
+					"side": 3,
+					"span": 17.6034,
+					"usableHeight": 20,
+					"usableWidth": 13.6034,
+					"yaw": 0
+				},
+				"s4": {
+					"centre": {
+						"x": -15.0255,
+						"y": 5,
+						"z": -101.2747
+					},
+					"side": 4,
+					"span": 17.6034,
+					"usableHeight": 20,
+					"usableWidth": 13.6034,
+					"yaw": 45
+				},
+				"s5": {
+					"centre": {
+						"x": -21.2492,
+						"y": 5,
+						"z": -86.2492
+					},
+					"side": 5,
+					"span": 17.6034,
+					"usableHeight": 20,
+					"usableWidth": 13.6034,
+					"yaw": 90
+				},
+				"s6": {
+					"centre": {
+						"x": -15.0255,
+						"y": 5,
+						"z": -71.2238
+					},
+					"side": 6,
+					"span": 17.6034,
+					"usableHeight": 20,
+					"usableWidth": 13.6034,
+					"yaw": 135
+				},
+				"s7": {
+					"centre": {
+						"x": 0,
+						"y": 5,
+						"z": -65
+					},
+					"side": 7,
+					"span": 17.6034,
+					"usableHeight": 20,
+					"usableWidth": 13.6034,
+					"yaw": 180
+				},
+				"s8": {
+					"centre": {
+						"x": 15.0255,
+						"y": 5,
+						"z": -71.2238
+					},
+					"side": 8,
+					"span": 17.6034,
+					"usableHeight": 20,
+					"usableWidth": 13.6034,
+					"yaw": 225
+				}
+			},
+			"traverse": {
+				"clearance": 22,
+				"length": 0,
+				"maxSlope": 0,
+				"minWidth": "Infinity"
+			}
+		},
+		{
+			"bounds": {
+				"maxX": -21.2492,
+				"maxY": 14,
+				"maxZ": -74.2492,
+				"minX": -37.7492,
+				"minY": -21,
+				"minZ": -90.7492
+			},
+			"frame": {
+				"pos": {
+					"x": -33.2492,
+					"y": -21,
+					"z": -74.2492
+				},
+				"yaw": 0
+			},
+			"half": "castle",
+			"id": "undercroft_stair",
+			"kind": "stairs",
+			"params": {
+				"headroom": 9,
+				"landingRise": 13,
+				"legA": 12,
+				"legB": 12,
+				"rise": 26,
+				"run": 24,
+				"steps": 26,
+				"turn": 270,
+				"width": 9
+			},
+			"placedBy": "mate",
+			"ports": {
+				"bottom": {
+					"height": 9,
+					"pos": {
+						"x": -33.2492,
+						"y": -21,
+						"z": -74.2492
+					},
+					"width": 9,
+					"yaw": 180
+				},
+				"top": {
+					"height": 9,
+					"pos": {
+						"x": -21.2492,
+						"y": 5,
+						"z": -86.2492
+					},
+					"width": 9,
+					"yaw": 270
+				}
+			},
+			"shell": 2,
+			"since": "0002_spawn_and_undercroft",
+			"solids": [
+				{
+					"poly": [
+						{
+							"x": -37.7492,
+							"z": -86.2492
+						},
+						{
+							"x": -28.7492,
+							"z": -86.2492
+						},
+						{
+							"x": -28.7492,
+							"z": -74.2492
+						},
+						{
+							"x": -37.7492,
+							"z": -74.2492
+						}
+					],
+					"y0": -21,
+					"y1": 1
+				},
+				{
+					"poly": [
+						{
+							"x": -21.2492,
+							"z": -90.7492
+						},
+						{
+							"x": -21.2492,
+							"z": -81.7492
+						},
+						{
+							"x": -33.2492,
+							"z": -81.7492
+						},
+						{
+							"x": -33.2492,
+							"z": -90.7492
+						}
+					],
+					"y0": -8,
+					"y1": 14
+				}
+			],
+			"traverse": {
+				"clearance": 9,
+				"length": 35.3836,
+				"maxSlope": 0,
+				"minWidth": 9,
+				"stepped": true
+			}
+		},
+		{
+			"bounds": {
+				"maxX": -12.2492,
+				"maxY": -6,
+				"maxZ": -44.2492,
+				"minX": -54.2492,
+				"minY": -21,
+				"minZ": -74.2492
+			},
+			"frame": {
+				"pos": {
+					"x": -33.2492,
+					"y": -21,
+					"z": -59.2492
+				},
+				"yaw": 0
+			},
+			"half": "castle",
+			"id": "undercroft",
+			"kind": "room",
+			"params": {
+				"centroid": {
+					"x": 0,
+					"z": 0
+				},
+				"doorHeight": 9,
+				"footprint": "rect",
+				"height": 15,
+				"poly": [
+					{
+						"x": -21,
+						"z": -15
+					},
+					{
+						"x": 21,
+						"z": -15
+					},
+					{
+						"x": 21,
+						"z": 15
+					},
+					{
+						"x": -21,
+						"z": 15
+					}
+				],
+				"sides": 4
+			},
+			"placedBy": "mate",
+			"portAlias": {
+				"e": "s2",
+				"n": "s1",
+				"s": "s3",
+				"w": "s4"
+			},
+			"ports": {
+				"s1": {
+					"height": 9,
+					"pos": {
+						"x": -33.2492,
+						"y": -21,
+						"z": -74.2492
+					},
+					"width": 9,
+					"yaw": 0
+				},
+				"s2": {
+					"height": 9,
+					"pos": {
+						"x": -12.2492,
+						"y": -21,
+						"z": -59.2492
+					},
+					"width": 9,
+					"yaw": 270
+				},
+				"s3": {
+					"height": 9,
+					"pos": {
+						"x": -33.2492,
+						"y": -21,
+						"z": -44.2492
+					},
+					"width": 9,
+					"yaw": 180
+				},
+				"s4": {
+					"height": 9,
+					"pos": {
+						"x": -54.2492,
+						"y": -21,
+						"z": -59.2492
+					},
+					"width": 9,
+					"yaw": 90
+				}
+			},
+			"role": "dig_breach",
+			"shell": 2.5,
+			"since": "0002_spawn_and_undercroft",
+			"solids": [
+				{
+					"poly": [
+						{
+							"x": -54.2492,
+							"z": -74.2492
+						},
+						{
+							"x": -12.2492,
+							"z": -74.2492
+						},
+						{
+							"x": -12.2492,
+							"z": -44.2492
+						},
+						{
+							"x": -54.2492,
+							"z": -44.2492
+						}
+					],
+					"y0": -21,
+					"y1": -6
+				}
+			],
+			"surfaces": {
+				"s1": {
+					"centre": {
+						"x": -33.2492,
+						"y": -21,
+						"z": -74.2492
+					},
+					"side": 1,
+					"span": 42,
+					"usableHeight": 12.5,
+					"usableWidth": 37,
+					"yaw": 0
+				},
+				"s2": {
+					"centre": {
+						"x": -12.2492,
+						"y": -21,
+						"z": -59.2492
+					},
+					"side": 2,
+					"span": 30,
+					"usableHeight": 12.5,
+					"usableWidth": 25,
+					"yaw": 270
+				},
+				"s3": {
+					"centre": {
+						"x": -33.2492,
+						"y": -21,
+						"z": -44.2492
+					},
+					"side": 3,
+					"span": 42,
+					"usableHeight": 12.5,
+					"usableWidth": 37,
+					"yaw": 180
+				},
+				"s4": {
+					"centre": {
+						"x": -54.2492,
+						"y": -21,
+						"z": -59.2492
+					},
+					"side": 4,
+					"span": 30,
+					"usableHeight": 12.5,
+					"usableWidth": 25,
+					"yaw": 90
+				}
+			},
+			"traverse": {
+				"clearance": 15,
+				"length": 0,
+				"maxSlope": 0,
+				"minWidth": "Infinity"
+			}
+		},
+		{
+			"bounds": {
+				"maxX": 36.2387,
+				"maxY": 32,
+				"maxZ": -98.4463,
+				"minX": 12.197,
+				"minY": 5,
+				"minZ": -122.4879
+			},
+			"frame": {
+				"pos": {
+					"x": 15.0255,
+					"y": 5,
+					"z": -101.2747
+				},
+				"yaw": 315
+			},
+			"half": "castle",
+			"id": "rocket_stair",
+			"kind": "stairs",
+			"params": {
+				"headroom": 9,
+				"landingRise": 18,
+				"legA": 26,
+				"legB": 0,
+				"rise": 18,
+				"run": 26,
+				"steps": 18,
+				"turn": 0,
+				"width": 8
+			},
+			"placedBy": "mate",
+			"ports": {
+				"bottom": {
+					"height": 9,
+					"pos": {
+						"x": 15.0255,
+						"y": 5,
+						"z": -101.2747
+					},
+					"width": 8,
+					"yaw": 135
+				},
+				"top": {
+					"height": 9,
+					"pos": {
+						"x": 33.4103,
+						"y": 23,
+						"z": -119.6595
+					},
+					"width": 8,
+					"yaw": 315
+				}
+			},
+			"shell": 2,
+			"since": "0003_dragon_gate_and_seams",
+			"solids": [
+				{
+					"poly": [
+						{
+							"x": 30.5818,
+							"z": -122.4879
+						},
+						{
+							"x": 36.2387,
+							"z": -116.8311
+						},
+						{
+							"x": 17.8539,
+							"z": -98.4463
+						},
+						{
+							"x": 12.197,
+							"z": -104.1031
+						}
+					],
+					"y0": 5,
+					"y1": 32
+				}
+			],
+			"traverse": {
+				"clearance": 9,
+				"length": 31.6228,
+				"maxSlope": 0,
+				"minWidth": 8,
+				"stepped": true
+			}
+		},
+		{
+			"bounds": {
+				"maxX": 69.4727,
+				"maxY": 49,
+				"maxZ": -107.6387,
+				"minX": 21.3894,
+				"minY": 23,
+				"minZ": -155.7219
+			},
+			"frame": {
+				"pos": {
+					"x": 45.4311,
+					"y": 23,
+					"z": -131.6803
+				},
+				"yaw": 315
+			},
+			"half": "castle",
+			"id": "rocket_pad",
+			"kind": "model",
+			"params": {
+				"placeholder": true,
+				"size": {
+					"x": 34,
+					"y": 26,
+					"z": 34
+				}
+			},
+			"placedBy": "mate",
+			"ports": {
+				"in": {
+					"height": 9,
+					"pos": {
+						"x": 33.4103,
+						"y": 23,
+						"z": -119.6595
+					},
+					"width": 8,
+					"yaw": 135
+				}
+			},
+			"role": "rocket_pad",
+			"shell": 0,
+			"since": "0003_dragon_gate_and_seams",
+			"solids": [
+				{
+					"poly": [
+						{
+							"x": 45.4311,
+							"z": -155.7219
+						},
+						{
+							"x": 69.4727,
+							"z": -131.6803
+						},
+						{
+							"x": 45.4311,
+							"z": -107.6387
+						},
+						{
+							"x": 21.3894,
+							"z": -131.6803
+						}
+					],
+					"y0": 23,
+					"y1": 49
+				}
+			],
+			"traverse": {
+				"clearance": 26,
+				"length": 0,
+				"maxSlope": 0,
+				"minWidth": "Infinity"
+			}
+		},
+		{
+			"bounds": {
+				"maxX": 56.2492,
+				"maxY": 15,
+				"maxZ": 5,
+				"minX": 21.2492,
+				"minY": 0,
+				"minZ": -91.2492
+			},
+			"frame": {
+				"pos": {
+					"x": 21.2492,
+					"y": 5,
+					"z": -86.2492
+				},
+				"yaw": 270
+			},
+			"half": "castle",
+			"id": "hall_east",
+			"kind": "corridor",
+			"params": {
+				"chamfer": 2,
+				"height": 10,
+				"maxSlope": 3.8141,
+				"runLength": 144.6172,
+				"section": "hex",
+				"width": 10
+			},
+			"placedBy": "mate",
+			"ports": {
+				"entry": {
+					"height": 10,
+					"pos": {
+						"x": 21.2492,
+						"y": 5,
+						"z": -86.2492
+					},
+					"width": 10,
+					"yaw": 90
+				},
+				"exit": {
+					"height": 10,
+					"pos": {
+						"x": 23,
+						"y": 0,
+						"z": 0
+					},
+					"width": 10,
+					"yaw": 90
+				}
+			},
+			"shell": 2,
+			"since": "0003_dragon_gate_and_seams",
+			"solids": [
+				{
+					"poly": [
+						{
+							"x": 51.2492,
+							"z": -91.2492
+						},
+						{
+							"x": 51.2492,
+							"z": -81.2492
+						},
+						{
+							"x": 21.2492,
+							"z": -81.2492
+						},
+						{
+							"x": 21.2492,
+							"z": -91.2492
+						}
+					],
+					"y0": 3,
+					"y1": 15
+				},
+				{
+					"poly": [
+						{
+							"x": 56.2492,
+							"z": -91.2492
+						},
+						{
+							"x": 56.2492,
+							"z": -81.2492
+						},
+						{
+							"x": 46.2492,
+							"z": -81.2492
+						},
+						{
+							"x": 46.2492,
+							"z": -91.2492
+						}
+					],
+					"y0": 3,
+					"y1": 13
+				},
+				{
+					"poly": [
+						{
+							"x": 56.2492,
+							"z": 0
+						},
+						{
+							"x": 46.2492,
+							"z": 0
+						},
+						{
+							"x": 46.2492,
+							"z": -86.2492
+						},
+						{
+							"x": 56.2492,
+							"z": -86.2492
+						}
+					],
+					"y0": 0,
+					"y1": 13
+				},
+				{
+					"poly": [
+						{
+							"x": 56.2492,
+							"z": 5
+						},
+						{
+							"x": 46.2492,
+							"z": 5
+						},
+						{
+							"x": 46.2492,
+							"z": -5
+						},
+						{
+							"x": 56.2492,
+							"z": -5
+						}
+					],
+					"y0": 0,
+					"y1": 10
+				},
+				{
+					"poly": [
+						{
+							"x": 23,
+							"z": 5
+						},
+						{
+							"x": 23,
+							"z": -5
+						},
+						{
+							"x": 51.2492,
+							"z": -5
+						},
+						{
+							"x": 51.2492,
+							"z": 5
+						}
+					],
+					"y0": 0,
+					"y1": 10
+				}
+			],
+			"traverse": {
+				"clearance": 10,
+				"length": 144.6172,
+				"maxSlope": 3.8141,
+				"minWidth": 10
+			}
+		}
+	]
+}
+

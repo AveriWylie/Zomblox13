@@ -1,0 +1,4 @@
+{
+	"languageMode": "nonstrict",
+	"globals": ["game", "workspace", "Instance", "CFrame", "Vector3", "Color3", "Enum"]
+}
