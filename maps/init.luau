@@ -15,4 +15,5 @@
 return {
 	default = "castle_front",
 	castle_front = require("@self/castle_front/manifest"),
+	spawn_yard = require("@self/spawn_yard/manifest"),
 }

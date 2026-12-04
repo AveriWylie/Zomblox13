@@ -1,0 +1,925 @@
+{
+	"bounds": {
+		"ceiling": 220,
+		"floor": -80,
+		"margin": 30,
+		"maxX": 300,
+		"maxZ": 300,
+		"minX": -300,
+		"minZ": -300
+	},
+	"edges": [
+		{
+			"from": "spawn_hall",
+			"fromPort": "s1",
+			"kind": "mate",
+			"since": "0002_spawn_and_bays",
+			"to": "bay_1",
+			"toPort": "s3",
+			"traverse": {
+				"clearance": 14,
+				"length": 0,
+				"maxSlope": 0,
+				"minWidth": "Infinity"
+			},
+			"twoWay": true
+		},
+		{
+			"from": "bay_1",
+			"fromPort": "s1",
+			"kind": "mate",
+			"since": "0002_spawn_and_bays",
+			"to": "bay_junction",
+			"toPort": "s3",
+			"traverse": {
+				"clearance": 14,
+				"length": 0,
+				"maxSlope": 0,
+				"minWidth": "Infinity"
+			},
+			"twoWay": true
+		},
+		{
+			"from": "bay_junction",
+			"fromPort": "s2",
+			"kind": "mate",
+			"since": "0002_spawn_and_bays",
+			"to": "tram_deck",
+			"toPort": "s4",
+			"traverse": {
+				"clearance": 14,
+				"length": 0,
+				"maxSlope": 0,
+				"minWidth": "Infinity"
+			},
+			"twoWay": true
+		},
+		{
+			"from": "tram_deck",
+			"fromPort": "s2",
+			"gate": "tram_gate",
+			"kind": "mate",
+			"since": "0002_spawn_and_bays",
+			"to": "tram_car",
+			"toPort": "dock",
+			"traverse": {
+				"clearance": 12,
+				"length": 0,
+				"maxSlope": 0,
+				"minWidth": "Infinity"
+			},
+			"twoWay": true
+		}
+	],
+	"features": [],
+	"frame": {
+		"anchor": "spawn_hall",
+		"axes": {
+			"forward": "-Z",
+			"right": "+X",
+			"up": "+Y"
+		},
+		"bearing": "0 = forward, + = clockwise from above",
+		"units": "studs"
+	},
+	"gates": [
+		{
+			"at": "tram_deck",
+			"cost": 1250,
+			"id": "tram_gate",
+			"kind": "door",
+			"label": "the tram gate",
+			"needs": [],
+			"needsNodes": [],
+			"since": "0002_spawn_and_bays"
+		}
+	],
+	"map": "spawn_yard",
+	"progression": {
+		"gateTier": {
+			"tram_gate": 2
+		},
+		"rounds": 3,
+		"tier": {
+			"bay_1": 1,
+			"bay_junction": 1,
+			"spawn_hall": 0,
+			"tram_car": 2,
+			"tram_deck": 1
+		}
+	},
+	"seams": [],
+	"sequence": [
+		{
+			"file": "0001_envelope",
+			"index": 1,
+			"spacesAdded": 0
+		},
+		{
+			"file": "0002_spawn_and_bays",
+			"index": 2,
+			"spacesAdded": 5
+		}
+	],
+	"spaces": [
+		{
+			"bounds": {
+				"maxX": 23,
+				"maxY": 20,
+				"maxZ": 17,
+				"minX": -23,
+				"minY": 0,
+				"minZ": -17
+			},
+			"frame": {
+				"pos": {
+					"x": 0,
+					"y": 0,
+					"z": 0
+				},
+				"yaw": 0
+			},
+			"half": "castle",
+			"id": "spawn_hall",
+			"kind": "room",
+			"params": {
+				"centroid": {
+					"x": 0,
+					"z": 0
+				},
+				"doorHeight": 11,
+				"footprint": "rect",
+				"height": 20,
+				"poly": [
+					{
+						"x": -23,
+						"z": -17
+					},
+					{
+						"x": 23,
+						"z": -17
+					},
+					{
+						"x": 23,
+						"z": 17
+					},
+					{
+						"x": -23,
+						"z": 17
+					}
+				],
+				"sides": 4
+			},
+			"placedBy": "anchor",
+			"portAlias": {
+				"e": "s2",
+				"n": "s1",
+				"s": "s3",
+				"w": "s4"
+			},
+			"ports": {
+				"s1": {
+					"height": 11,
+					"pos": {
+						"x": 0,
+						"y": 0,
+						"z": -17
+					},
+					"width": 10,
+					"yaw": 0
+				},
+				"s2": {
+					"height": 11,
+					"pos": {
+						"x": 23,
+						"y": 0,
+						"z": 0
+					},
+					"width": 10,
+					"yaw": 270
+				},
+				"s3": {
+					"height": 11,
+					"pos": {
+						"x": 0,
+						"y": 0,
+						"z": 17
+					},
+					"width": 10,
+					"yaw": 180
+				},
+				"s4": {
+					"height": 11,
+					"pos": {
+						"x": -23,
+						"y": 0,
+						"z": 0
+					},
+					"width": 10,
+					"yaw": 90
+				}
+			},
+			"role": "spawn",
+			"shell": 2.5,
+			"since": "0002_spawn_and_bays",
+			"solids": [
+				{
+					"poly": [
+						{
+							"x": -23,
+							"z": -17
+						},
+						{
+							"x": 23,
+							"z": -17
+						},
+						{
+							"x": 23,
+							"z": 17
+						},
+						{
+							"x": -23,
+							"z": 17
+						}
+					],
+					"y0": 0,
+					"y1": 20
+				}
+			],
+			"surfaces": {
+				"s1": {
+					"centre": {
+						"x": 0,
+						"y": 0,
+						"z": -17
+					},
+					"side": 1,
+					"span": 46,
+					"usableHeight": 17.5,
+					"usableWidth": 41,
+					"yaw": 0
+				},
+				"s2": {
+					"centre": {
+						"x": 23,
+						"y": 0,
+						"z": 0
+					},
+					"side": 2,
+					"span": 34,
+					"usableHeight": 17.5,
+					"usableWidth": 29,
+					"yaw": 270
+				},
+				"s3": {
+					"centre": {
+						"x": 0,
+						"y": 0,
+						"z": 17
+					},
+					"side": 3,
+					"span": 46,
+					"usableHeight": 17.5,
+					"usableWidth": 41,
+					"yaw": 180
+				},
+				"s4": {
+					"centre": {
+						"x": -23,
+						"y": 0,
+						"z": 0
+					},
+					"side": 4,
+					"span": 34,
+					"usableHeight": 17.5,
+					"usableWidth": 29,
+					"yaw": 90
+				}
+			},
+			"traverse": {
+				"clearance": 20,
+				"length": 0,
+				"maxSlope": 0,
+				"minWidth": "Infinity"
+			}
+		},
+		{
+			"bounds": {
+				"maxX": 8,
+				"maxY": 14,
+				"maxZ": -17,
+				"minX": -8,
+				"minY": 0,
+				"minZ": -39
+			},
+			"frame": {
+				"pos": {
+					"x": 0,
+					"y": 0,
+					"z": -28
+				},
+				"yaw": 0
+			},
+			"half": "castle",
+			"id": "bay_1",
+			"kind": "room",
+			"params": {
+				"centroid": {
+					"x": 0,
+					"z": 0
+				},
+				"doorHeight": 11,
+				"footprint": "rect",
+				"height": 14,
+				"poly": [
+					{
+						"x": -8,
+						"z": -11
+					},
+					{
+						"x": 8,
+						"z": -11
+					},
+					{
+						"x": 8,
+						"z": 11
+					},
+					{
+						"x": -8,
+						"z": 11
+					}
+				],
+				"sides": 4
+			},
+			"placedBy": "mate",
+			"portAlias": {
+				"e": "s2",
+				"n": "s1",
+				"s": "s3",
+				"w": "s4"
+			},
+			"ports": {
+				"s1": {
+					"height": 11,
+					"pos": {
+						"x": 0,
+						"y": 0,
+						"z": -39
+					},
+					"width": 10,
+					"yaw": 0
+				},
+				"s2": {
+					"height": 11,
+					"pos": {
+						"x": 8,
+						"y": 0,
+						"z": -28
+					},
+					"width": 10,
+					"yaw": 270
+				},
+				"s3": {
+					"height": 11,
+					"pos": {
+						"x": 0,
+						"y": 0,
+						"z": -17
+					},
+					"width": 10,
+					"yaw": 180
+				},
+				"s4": {
+					"height": 11,
+					"pos": {
+						"x": -8,
+						"y": 0,
+						"z": -28
+					},
+					"width": 10,
+					"yaw": 90
+				}
+			},
+			"shell": 2,
+			"since": "0002_spawn_and_bays",
+			"solids": [
+				{
+					"poly": [
+						{
+							"x": -8,
+							"z": -39
+						},
+						{
+							"x": 8,
+							"z": -39
+						},
+						{
+							"x": 8,
+							"z": -17
+						},
+						{
+							"x": -8,
+							"z": -17
+						}
+					],
+					"y0": 0,
+					"y1": 14
+				}
+			],
+			"surfaces": {
+				"s1": {
+					"centre": {
+						"x": 0,
+						"y": 0,
+						"z": -39
+					},
+					"side": 1,
+					"span": 16,
+					"usableHeight": 12,
+					"usableWidth": 12,
+					"yaw": 0
+				},
+				"s2": {
+					"centre": {
+						"x": 8,
+						"y": 0,
+						"z": -28
+					},
+					"side": 2,
+					"span": 22,
+					"usableHeight": 12,
+					"usableWidth": 18,
+					"yaw": 270
+				},
+				"s3": {
+					"centre": {
+						"x": 0,
+						"y": 0,
+						"z": -17
+					},
+					"side": 3,
+					"span": 16,
+					"usableHeight": 12,
+					"usableWidth": 12,
+					"yaw": 180
+				},
+				"s4": {
+					"centre": {
+						"x": -8,
+						"y": 0,
+						"z": -28
+					},
+					"side": 4,
+					"span": 22,
+					"usableHeight": 12,
+					"usableWidth": 18,
+					"yaw": 90
+				}
+			},
+			"traverse": {
+				"clearance": 14,
+				"length": 0,
+				"maxSlope": 0,
+				"minWidth": "Infinity"
+			}
+		},
+		{
+			"bounds": {
+				"maxX": 15,
+				"maxY": 14,
+				"maxZ": -39,
+				"minX": -15,
+				"minY": 0,
+				"minZ": -65
+			},
+			"frame": {
+				"pos": {
+					"x": 0,
+					"y": 0,
+					"z": -52
+				},
+				"yaw": 0
+			},
+			"half": "castle",
+			"id": "bay_junction",
+			"kind": "room",
+			"params": {
+				"centroid": {
+					"x": 0,
+					"z": 0
+				},
+				"doorHeight": 11,
+				"footprint": "rect",
+				"height": 14,
+				"poly": [
+					{
+						"x": -15,
+						"z": -13
+					},
+					{
+						"x": 15,
+						"z": -13
+					},
+					{
+						"x": 15,
+						"z": 13
+					},
+					{
+						"x": -15,
+						"z": 13
+					}
+				],
+				"sides": 4
+			},
+			"placedBy": "mate",
+			"portAlias": {
+				"e": "s2",
+				"n": "s1",
+				"s": "s3",
+				"w": "s4"
+			},
+			"ports": {
+				"s1": {
+					"height": 11,
+					"pos": {
+						"x": 0,
+						"y": 0,
+						"z": -65
+					},
+					"width": 10,
+					"yaw": 0
+				},
+				"s2": {
+					"height": 11,
+					"pos": {
+						"x": 15,
+						"y": 0,
+						"z": -52
+					},
+					"width": 10,
+					"yaw": 270
+				},
+				"s3": {
+					"height": 11,
+					"pos": {
+						"x": 0,
+						"y": 0,
+						"z": -39
+					},
+					"width": 10,
+					"yaw": 180
+				},
+				"s4": {
+					"height": 11,
+					"pos": {
+						"x": -15,
+						"y": 0,
+						"z": -52
+					},
+					"width": 10,
+					"yaw": 90
+				}
+			},
+			"role": "junction",
+			"shell": 2,
+			"since": "0002_spawn_and_bays",
+			"solids": [
+				{
+					"poly": [
+						{
+							"x": -15,
+							"z": -65
+						},
+						{
+							"x": 15,
+							"z": -65
+						},
+						{
+							"x": 15,
+							"z": -39
+						},
+						{
+							"x": -15,
+							"z": -39
+						}
+					],
+					"y0": 0,
+					"y1": 14
+				}
+			],
+			"surfaces": {
+				"s1": {
+					"centre": {
+						"x": 0,
+						"y": 0,
+						"z": -65
+					},
+					"side": 1,
+					"span": 30,
+					"usableHeight": 12,
+					"usableWidth": 26,
+					"yaw": 0
+				},
+				"s2": {
+					"centre": {
+						"x": 15,
+						"y": 0,
+						"z": -52
+					},
+					"side": 2,
+					"span": 26,
+					"usableHeight": 12,
+					"usableWidth": 22,
+					"yaw": 270
+				},
+				"s3": {
+					"centre": {
+						"x": 0,
+						"y": 0,
+						"z": -39
+					},
+					"side": 3,
+					"span": 30,
+					"usableHeight": 12,
+					"usableWidth": 26,
+					"yaw": 180
+				},
+				"s4": {
+					"centre": {
+						"x": -15,
+						"y": 0,
+						"z": -52
+					},
+					"side": 4,
+					"span": 26,
+					"usableHeight": 12,
+					"usableWidth": 22,
+					"yaw": 90
+				}
+			},
+			"traverse": {
+				"clearance": 14,
+				"length": 0,
+				"maxSlope": 0,
+				"minWidth": "Infinity"
+			}
+		},
+		{
+			"bounds": {
+				"maxX": 41,
+				"maxY": 14,
+				"maxZ": -42,
+				"minX": 15,
+				"minY": 0,
+				"minZ": -62
+			},
+			"frame": {
+				"pos": {
+					"x": 28,
+					"y": 0,
+					"z": -52
+				},
+				"yaw": 0
+			},
+			"half": "castle",
+			"id": "tram_deck",
+			"kind": "room",
+			"params": {
+				"centroid": {
+					"x": 0,
+					"z": 0
+				},
+				"doorHeight": 11,
+				"footprint": "rect",
+				"height": 14,
+				"poly": [
+					{
+						"x": -13,
+						"z": -10
+					},
+					{
+						"x": 13,
+						"z": -10
+					},
+					{
+						"x": 13,
+						"z": 10
+					},
+					{
+						"x": -13,
+						"z": 10
+					}
+				],
+				"sides": 4
+			},
+			"placedBy": "mate",
+			"portAlias": {
+				"e": "s2",
+				"n": "s1",
+				"s": "s3",
+				"w": "s4"
+			},
+			"ports": {
+				"s1": {
+					"height": 11,
+					"pos": {
+						"x": 28,
+						"y": 0,
+						"z": -62
+					},
+					"width": 10,
+					"yaw": 0
+				},
+				"s2": {
+					"height": 11,
+					"pos": {
+						"x": 41,
+						"y": 0,
+						"z": -52
+					},
+					"width": 10,
+					"yaw": 270
+				},
+				"s3": {
+					"height": 11,
+					"pos": {
+						"x": 28,
+						"y": 0,
+						"z": -42
+					},
+					"width": 10,
+					"yaw": 180
+				},
+				"s4": {
+					"height": 11,
+					"pos": {
+						"x": 15,
+						"y": 0,
+						"z": -52
+					},
+					"width": 10,
+					"yaw": 90
+				}
+			},
+			"role": "tram_dock",
+			"shell": 2,
+			"since": "0002_spawn_and_bays",
+			"solids": [
+				{
+					"poly": [
+						{
+							"x": 15,
+							"z": -62
+						},
+						{
+							"x": 41,
+							"z": -62
+						},
+						{
+							"x": 41,
+							"z": -42
+						},
+						{
+							"x": 15,
+							"z": -42
+						}
+					],
+					"y0": 0,
+					"y1": 14
+				}
+			],
+			"surfaces": {
+				"s1": {
+					"centre": {
+						"x": 28,
+						"y": 0,
+						"z": -62
+					},
+					"side": 1,
+					"span": 26,
+					"usableHeight": 12,
+					"usableWidth": 22,
+					"yaw": 0
+				},
+				"s2": {
+					"centre": {
+						"x": 41,
+						"y": 0,
+						"z": -52
+					},
+					"side": 2,
+					"span": 20,
+					"usableHeight": 12,
+					"usableWidth": 16,
+					"yaw": 270
+				},
+				"s3": {
+					"centre": {
+						"x": 28,
+						"y": 0,
+						"z": -42
+					},
+					"side": 3,
+					"span": 26,
+					"usableHeight": 12,
+					"usableWidth": 22,
+					"yaw": 180
+				},
+				"s4": {
+					"centre": {
+						"x": 15,
+						"y": 0,
+						"z": -52
+					},
+					"side": 4,
+					"span": 20,
+					"usableHeight": 12,
+					"usableWidth": 16,
+					"yaw": 90
+				}
+			},
+			"traverse": {
+				"clearance": 14,
+				"length": 0,
+				"maxSlope": 0,
+				"minWidth": "Infinity"
+			}
+		},
+		{
+			"bounds": {
+				"maxX": 55,
+				"maxY": 12,
+				"maxZ": -45,
+				"minX": 41,
+				"minY": 0,
+				"minZ": -59
+			},
+			"frame": {
+				"pos": {
+					"x": 48,
+					"y": 0,
+					"z": -52
+				},
+				"yaw": 0
+			},
+			"half": "castle",
+			"id": "tram_car",
+			"kind": "model",
+			"params": {
+				"placeholder": true,
+				"size": {
+					"x": 14,
+					"y": 12,
+					"z": 14
+				}
+			},
+			"placedBy": "mate",
+			"ports": {
+				"dock": {
+					"height": 11,
+					"pos": {
+						"x": 41,
+						"y": 0,
+						"z": -52
+					},
+					"width": 10,
+					"yaw": 90
+				}
+			},
+			"role": "tram_car",
+			"shell": 0,
+			"since": "0002_spawn_and_bays",
+			"solids": [
+				{
+					"poly": [
+						{
+							"x": 41,
+							"z": -59
+						},
+						{
+							"x": 55,
+							"z": -59
+						},
+						{
+							"x": 55,
+							"z": -45
+						},
+						{
+							"x": 41,
+							"z": -45
+						}
+					],
+					"y0": 0,
+					"y1": 12
+				}
+			],
+			"traverse": {
+				"clearance": 12,
+				"length": 0,
+				"maxSlope": 0,
+				"minWidth": "Infinity"
+			}
+		}
+	]
+}
+
